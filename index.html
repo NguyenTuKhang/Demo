@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quà tặng 8/3 cho vk iu 💖</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ========== MÀN HÌNH PASS ========== -->
+<div id="lockScreen" class="screen active">
+  <div class="card lock-card" style="border-radius: 8%;padding: auto; ">
+
+    <!-- <div class="heart-icon">❤️</div>
+    <br> -->
+    <img src="./images/2.jpg" alt="Ảnh index" class="avatar" style="width: 75%;">
+    <h3 class="lock-title">Mời em iu nhập mật khẩu 💗</h3>
+
+    <div class="dots">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <div class="keypad">
+      <button style="font-weight: bold; color: rgb(255, 0, 106);" onclick="press(1)">1</button>
+      <button style="font-weight: bold; color: rgb(255, 0, 106);" onclick="press(2)">2</button>
+      <button style="font-weight: bold; color: rgb(255, 0, 106);" onclick="press(3)">3</button>
+      <button style="font-weight: bold; color: rgb(255, 0, 106);" onclick="press(4)">4</button>
+      <button style="font-weight: bold; color: rgb(255, 0, 106);" onclick="press(5)">5</button>
+      <button style="font-weight: bold; color: rgb(255, 0, 106);" onclick="press(6)">6</button>
+      <button style="font-weight: bold; color: rgb(255, 0, 106);" onclick="press(7)">7</button>
+      <button style="font-weight: bold; color: rgb(255, 0, 106);" onclick="press(8)">8</button>
+      <button style="font-weight: bold; color: rgb(255, 0, 106);" onclick="press(9)">9</button>
+      <button>❤️</button>
+      <button style="font-weight: bold; color: rgb(255, 0, 106);" onclick="press(0)">0</button>
+      <button onclick="clearPass()" aria-label="Xóa mật khẩu" style="color: rgb(255, 0, 106)">
+        <i class="fa-solid fa-delete-left"></i>
+    </button>
+    </div>
+
+  </div>
+</div>
+
+<!-- ========== MENU ========== -->
+<div id="menuScreen" class="screen">
+  <div class="cute-menu">
+
+   <div class="cute-card gift-card" style="--i:1" onclick="openLetter()">
+  💌
+  <h3>Thư của ck</h3>
+</div>
+
+<div class="cute-card gift-card" style="--i:2" onclick="openImage()">
+  <h3>Ảnh của chúng mình</h3>
+</div>
+
+<div class="cute-card gift-card" style="--i:3" onclick="openGift()">
+  🎁
+  <h3>Quà tặng vk</h3>
+</div>
+
+  </div>
+</div>
+
+<!-- ========== LETTER ========== -->
+<div id="letterScreen" class="screen">
+  <div class="letter cute-letter">
+    <button class="close" onclick="showScreen('menuScreen')">X</button>
+
+    <div class="letter-header">
+      💌 Gửi vk xinh iu của ck 💖
+    </div>
+
+    <div id="letterContent" class="letter-content"></div>
+
+  </div>
+</div>
+
+<!-- ========== IMAGE ========== -->
+<div id="imageScreen" class="screen">
+  <button class="close" onclick="showScreen('menuScreen')">X</button>
+
+  <div class="image-container">
+    <h2 class="image-title">Happy Women's Day 💖</h2>
+
+    <div class="slider">
+      <div class="slide-track">
+        <img src="./images/3.jpg" alt="">
+        <img src="./images/1.jpg" alt="">
+        <img src="./images/5.jpg" alt="">
+        <img src="./images/6.jpg" alt="">
+        <img src="./images/7.jpg" alt="">
+
+        <!-- lặp lại để chạy vô hạn -->
+        <img src="./images/3.jpg" alt="">
+        <img src="./images/1.jpg" alt="">
+        <img src="./images/5.jpg" alt="">
+        <img src="./images/6.jpg" alt="">
+        <img src="./images/7.jpg" alt="">
+        <!-- <img src="./images/8.jpg" alt="">
+        <img src="./images/9.jpg" alt="">
+        <img src="./images/23.jpg" alt="">
+        <img src="./images/11.jpg" alt="">
+        <img src="./images/12.jpg" alt="">
+        <img src="./images/23.jpg" alt="">
+        <img src="./images/25.jpg" alt="">
+        <img src="./images/27.jpg" alt=""> -->
+      </div>
+    </div>
+    <br>
+    <div class="slider">
+      <div class="slide-track" style="animation-direction: reverse;">
+        <img src="./images/13.jpg" alt="">
+        <img src="./images/14.jpg" alt="">
+        <img src="./images/15.jpg" alt="">
+        <img src="./images/17.jpg" alt="">
+        <img src="./images/16.jpg" alt="">
+
+        <!-- lặp lại để chạy vô hạn -->
+         <img src="./images/13.jpg" alt="">
+        <img src="./images/14.jpg" alt="">
+        <img src="./images/15.jpg" alt="">
+        <img src="./images/17.jpg" alt="">
+        <img src="./images/16.jpg" alt="">
+        <!-- <img src="./images/18.jpg" alt="">
+        <img src="./images/23.jpg" alt="">
+        <img src="./images/20.jpg" alt="">
+        <img src="./images/21.jpg" alt="">
+        <img src="./images/22.jpg" alt="">
+        <img src="./images/24.jpg" alt="">
+        <img src="./images/26.jpg" alt="">
+        <img src="./images/28.jpg" alt=""> -->
+      </div>
+    </div>
+  </div>
+</div>
+<!-- //Trái tim -->
+ <div id="giftScreen" class="screen" style="background-color: black;">
+    <button class="close" onclick="showScreen('menuScreen')">X</button>
+
+    <div class="stars" id="starField"></div>
+  <div class="container" id="heartContainer"></div>
+  <div id="messageContainer"></div>
+ </div>
+
+<audio id="bgMusic" loop>
+  <source src="./music/music.mp3" type="audio/mpeg">
+</audio>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,608 @@
+body{
+  margin:0;
+  padding: 0;
+  box-sizing: border-box;
+  overflow-x: hidden;
+  font-family: 'Pacifico', cursive;
+  background: linear-gradient(to bottom,#ffb6d9,#ffcce6);
+  text-align:center;
+}
+
+.screen{
+  display:none;
+  height:100vh;
+  justify-content:center;
+  align-items:center;
+}
+
+.active{
+  display:flex;
+}
+
+.card{
+  background:white;
+  padding:20px;
+  border-radius:20px;
+  width:300px;
+}
+
+.avatar{
+  width:120px;
+  border-radius:20px;
+}
+
+.keypad{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:10px;
+  margin-top:15px;
+}
+
+.keypad button{
+  padding:15px;
+  border:none;
+  border-radius:50%;
+  background:#ffd6e7;
+  font-size:18px;
+}
+
+.menu{
+  display:grid;
+  gap:20px;
+}
+
+.box{
+  background:white;
+  padding:30px;
+  border-radius:20px;
+  cursor:pointer;
+  width:200px;
+}
+
+.letter{
+  background:white;
+  padding:30px;
+  border-radius:20px;
+  width:300px;
+}
+
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:10px;
+}
+
+.gallery img{
+  width:150px;
+  border-radius:15px;
+}
+
+.close{
+  position:absolute;
+  top:20px;
+  right:20px;
+  background:#ff4d88;
+  color:white;
+  border:none;
+  border-radius:50%;
+  padding:10px;
+    z-index: 9999;   /* QUAN TRỌNG */
+
+}
+
+.love-container{
+  color:white;
+  font-size:30px;
+  animation: glow 1s infinite alternate;
+}
+
+@keyframes glow{
+  from{ text-shadow:0 0 10px white; }
+  to{ text-shadow:0 0 30px pink; }
+}
+.lock-card{
+  background: rgba(255,255,255,0.95);
+  /* backdrop-filter: blur(10px); */
+  border-radius:30px;
+  padding:30px;
+}
+
+.heart-icon{
+  font-size:40px;
+  animation: heartbeat 1s infinite;
+}
+
+.lock-title{
+  margin-top:10px;
+  color:#ff4d88;
+}
+
+@keyframes heartbeat{
+  0%{transform:scale(1)}
+  50%{transform:scale(1.2)}
+  100%{transform:scale(1)}
+}
+
+.dots{
+  margin:20px 0;
+}
+
+.dots span{
+  width:16px;
+  height:16px;
+  background:#ffd6e7;
+  border-radius:50%;
+  display:inline-block;
+  margin:0 8px;
+  transition:0.3s;
+}
+
+.dots span.active-dot{
+  background:#ff4d88;
+  transform:scale(1.3);
+  box-shadow:0 0 10px hotpink;
+}
+/* ===== MENU MỚI ===== */
+
+.cute-menu{
+  display:flex;
+  flex-direction:column;
+  gap:30px;
+}
+
+.cute-card{
+  background:white;
+  width:280px;
+  padding:40px 0;
+  border-radius:30px;
+  text-align:center;
+  font-size:40px;
+  cursor:pointer;
+  box-shadow:0 10px 25px rgba(255,0,128,0.2);
+  transition:0.3s;
+  position:relative;
+}
+
+.cute-card h3{
+  margin-top:15px;
+  font-size:20px;
+  color:#ff4d88;
+}
+
+.cute-card:hover{
+  transform:translateY(-10px) scale(1.05);
+  box-shadow:0 20px 35px rgba(255,0,128,0.4);
+}
+
+/* nhấp vào nảy nhẹ */
+.cute-card:active{
+  transform:scale(0.95);
+}
+
+/* gift lắc lắc */
+.gift-card{
+  animation: wiggle 2s infinite;
+  animation-delay: calc(var(--i) * 0.5s);
+}
+
+@keyframes wiggle{
+  0%{transform:rotate(0)}
+  25%{transform:rotate(3deg)}
+  50%{transform:rotate(0)}
+  75%{transform:rotate(-3deg)}
+  100%{transform:rotate(0)}
+}
+/* ===== IMAGE PAGE ===== */
+
+.image-container{
+  background:#f3f3f7;
+  padding:40px;
+  border-radius:30px;
+  width:90%;
+  max-width:900px;
+  overflow:hidden;
+  box-shadow:0 10px 40px rgba(0,0,0,0.1);
+}
+
+.image-title{
+  color:#ff4d88;
+  margin-bottom:30px;
+}
+
+.slider{
+  overflow:hidden;
+  /* position:relative; */
+  width: 100%;
+  
+}
+
+.slide-track{
+  display:flex;
+  gap:20px;
+  width: max-content;
+  animation:scroll 10s linear infinite;
+}
+
+.slide-track img{
+  width:200px;
+  height:280px;
+  object-fit:cover;
+  border-radius:20px;
+  box-shadow:0 10px 20px rgba(0,0,0,0.15);
+  /* transition:0.3s; */
+}
+
+.slide-track img:hover{
+  transform:scale(1.1);
+}
+
+@keyframes scroll{
+  0%{
+    transform: translateX(0);
+  }
+  100%{
+    transform: translateX(calc(-1 * (200px + 20px) * 5));
+  }
+}
+/* ===== GIFT PAGE ===== */
+
+.love-text{
+  color:white;
+  text-shadow:0 0 20px hotpink;
+  margin-bottom:20px;
+}
+
+.gift-msg{
+  margin-top:20px;
+  font-size:20px;
+  color:white;
+  text-shadow:0 0 10px pink;
+}
+
+@keyframes floatFlower{
+  0%{transform:translateY(0);}
+  50%{transform:translateY(-20px);}
+  100%{transform:translateY(0);}
+}
+
+@keyframes fadeIn{
+  from{opacity:0; transform:scale(0.8);}
+  to{opacity:1; transform:scale(1);}
+}
+/* //Trái tim */
+.container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  perspective: 1000px;
+  z-index: 2;
+}
+.photo {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px hotpink;
+  object-fit: cover;
+  opacity: 0;
+  transform: scale(0.5);
+  transition: all 0.6s ease;
+}
+.photo.show {
+  opacity: 1;
+  transform: scale(1);
+}
+.photo:hover {
+  transform: scale(1.2);
+  z-index: 9999;
+}
+.stars {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  overflow: hidden;
+}
+.star {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background: white;
+  border-radius: 50%;
+  animation: twinkle 2s infinite ease-in-out;
+  opacity: 0.8;
+}
+@keyframes twinkle {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 1; }
+}
+.shooting-star {
+  position: absolute;
+  width: 100px;
+  height: 2px;
+  background: linear-gradient(90deg, white, transparent);
+  animation: shoot 1s linear forwards;
+  z-index: 1;
+}
+@keyframes shoot {
+  from {
+    transform: translate(0, 0) rotate(45deg);
+    opacity: 1;
+  }
+  to {
+    transform: translate(500px, 500px) rotate(45deg);
+    opacity: 0;
+  }
+}
+.star-burst {
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  background: white;
+  border-radius: 50%;
+  opacity: 0.8;
+  animation: burst 800ms ease-out forwards;
+  pointer-events: none;
+}
+@keyframes burst {
+  0% { transform: scale(1); opacity: 1; }
+  100% { transform: translate(var(--dx), var(--dy)) scale(0.5); opacity: 0; }
+}
+
+#messageContainer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.falling-message {
+  position: absolute;
+  white-space: nowrap;
+  font-weight: bold;
+  background: linear-gradient(45deg, #ff00ff, #00ffff, #ffff00, #ff00ff);
+  background-size: 300% 300%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: fallMessage linear forwards, sparkleColor 4s infinite linear, glow 2s infinite alternate;
+  text-shadow: 0 0 5px #fff, 0 0 10px hotpink, 0 0 15px cyan;
+  opacity: 0.9;
+}
+
+@keyframes sparkleColor {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes glow {
+  0% { text-shadow: 0 0 5px #fff, 0 0 10px hotpink, 0 0 15px cyan; }
+  100% { text-shadow: 0 0 10px yellow, 0 0 20px deeppink, 0 0 30px lightblue; }
+}
+
+@keyframes fallMessage {
+  0% { transform: translateY(-50px); opacity: 0; }
+  10% { opacity: 1; }
+  80% { opacity: 1; }
+  95% { opacity: 0.5; }
+  100% { transform: translateY(100vh); opacity: 0; }
+}
+
+@media (max-width: 600px) {
+  .photo {
+    width: 60px;
+    height: 60px;
+  }
+}
+/* letter */
+/* ===== LETTER TRANG DỄ THƯƠNG ===== */
+
+.cute-letter{
+  width: 350px;
+  max-width: 90%;
+  padding: 40px 30px;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #fff0f6, #ffe6f0);
+  box-shadow: 0 15px 40px rgba(255,0,128,0.2);
+  position: relative;
+  animation: fadeInLetter 0.8s ease;
+}
+
+.letter-header{
+  font-size: 22px;
+  color: #ff4d88;
+  margin-bottom: 20px;
+  font-weight: bold;
+  animation: heartbeat 1.5s infinite;
+}
+
+.letter-content{
+  font-family: 'Dancing Script', cursive;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.8;
+  color: #5a3d4d;
+  white-space: pre-line;
+  min-height: 180px;
+  letter-spacing: 1px;
+}
+
+@keyframes fadeInLetter{
+  from{
+    opacity:0;
+    transform: scale(0.8);
+  }
+  to{
+    opacity:1;
+    transform: scale(1);
+  }
+}
+
+/* =========================
+   RESPONSIVE CHO ĐIỆN THOẠI
+========================= */
+
+@media (max-width: 768px){
+
+  body{
+    overflow:auto;
+  }
+
+  .card{
+    width:90%;
+    max-width:350px;
+  }
+
+  .lock-card{
+    padding:25px 20px;
+  }
+
+  .avatar{
+    width:80%;
+    max-width:220px;
+  }
+
+  .lock-title{
+    font-size:18px;
+  }
+
+  .dots span{
+    width:14px;
+    height:14px;
+    margin:0 6px;
+  }
+
+  /* keypad */
+  .keypad{
+    gap:8px;
+  }
+
+  .keypad button{
+    padding:12px;
+    font-size:16px;
+  }
+
+  /* ===== MENU ===== */
+
+  .cute-menu{
+    width:100%;
+    align-items:center;
+    gap:25px;
+  }
+
+  .cute-card{
+    width:85%;
+    max-width:320px;
+    padding:30px 0;
+    font-size:32px;
+  }
+
+  .cute-card h3{
+    font-size:18px;
+  }
+
+  /* ===== LETTER ===== */
+
+  .cute-letter{
+    width:90%;
+    padding:30px 20px;
+  }
+
+  .letter-content{
+    font-size:20px;
+  }
+
+  /* ===== IMAGE SLIDER ===== */
+
+  .image-container{
+    width:95%;
+    padding:20px;
+  }
+
+  .slide-track img{
+    width:140px;
+    height:200px;
+  }
+
+  /* animation chạy chậm lại */
+  .slide-track{
+    animation:scroll 15s linear infinite;
+  }
+
+  /* ===== GIFT PAGE ===== */
+
+  .photo{
+    width:55px;
+    height:55px;
+  }
+
+}
+
+
+/* ===== MÀN HÌNH NHỎ (iPhone SE...) ===== */
+
+@media (max-width: 480px){
+
+  .cute-card{
+    font-size:28px;
+    padding:25px 0;
+  }
+
+  .letter-content{
+    font-size:18px;
+  }
+
+  .slide-track img{
+    width:120px;
+    height:170px;
+  }
+
+}
+
+@keyframes menuHeartFloat{
+
+  0%{
+    transform: translateY(0) scale(0.8);
+    opacity:0;
+  }
+
+  10%{
+    opacity:1;
+  }
+
+  100%{
+    transform: translateY(-100vh) scale(1.2);
+    opacity:0;
+  }
+
+}
+#menuScreen div{
+  will-change: transform;
+}
+@keyframes lockHeartFloat{
+
+  0%{
+    transform: translateY(0) scale(0.7);
+    opacity:0;
+  }
+
+  20%{
+    opacity:1;
+  }
+
+  100%{
+    transform: translateY(-110vh) scale(1.3);
+    opacity:0;
+  }
+
+}
+#lockScreen{
+  position:relative;
+  overflow:hidden;
+}
+.cute-card{
+  will-change: transform;
+}
