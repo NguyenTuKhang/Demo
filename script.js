@@ -271,19 +271,19 @@ document.addEventListener('touchstart', (e) => {
 let typingTimeout = null;
 let typingIndex = 0;
 const fullLetter = `
-Nhân ngày 8/3, ck có món quà nhỏ tặng vk,
-ck mong là vk thích nó 💕
+Nhân ngày 8/3 thì chồng có món quà nhỏ muốn tặng vợ iu và chồng mong là vợ thích nó 💕
 
-Cảm ơn vk vì đã luôn bên cạnh ck và mang lại
-hơi ấm cho trái tim ck.
+Anh cảm ơn em vì đã luôn yêu thương, bên cạnh và mang lại hơi ấm cho trái tim anh.
 
-Từ ngày có vk bên cạnh,
-ck thấy mình trở nên tốt hơn mỗi ngày.
+Từ ngày có em bên cạnh thì anh thấy anh được em yêu thương rất nhiều 
+Thời gian em đồng hành với anh thì anh thấy mình trở nên tốt hơn mỗi ngày, anh cảm thấy anh rất may mắn khi có em ạ 💕.
+Anh yêu thương em rất nhiều ❤️ và anh hứa sẽ luôn ở bên cạnh em dù có chuyện gì xảy ra đi nữa 💑.
 
-Anh yêu em rất nhiều ❤️
 
-Chúc em một ngày 8/3 thật ý nghĩa
-và tràn đầy niềm vui 🌷
+Anh chúc em 1 ngày 8/3 thật nhiều niềm vui, mãi mãi hạnh phúc bên cạnh gia đình và anh nha 🌷.
+Anh thương em 💕
+
+Chồng iu của vợ ❤️
 `;
 
 function startTypingLetter() {
